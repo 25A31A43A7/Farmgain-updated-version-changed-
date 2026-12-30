@@ -1,0 +1,6 @@
+{
+  "name": "farmgain",
+  "description": "Agricultural procurement and marketplace platform connecting farmers with RBKs, PACS, government procurement centres, Rythu Bazaars, wholesale markets, and private buyers.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
